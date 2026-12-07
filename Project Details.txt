@@ -1,0 +1,38 @@
+Customer Segmentation Engine
+
+Language: Python 3.10+
+Frontend: Streamlit
+Machine Learning: Scikit-learn
+Data Processing: Pandas, NumPy
+Visualizations: Plotly
+
+Software features
+- CSV and Excel upload: Analyze customer datasets.
+- RFM analysis: Calculate Recency, Frequency, and Monetary value from transaction records.
+- K-Means clustering: Automatically group customers by behavioral similarities.
+- Cluster optimization: Compare candidate cluster counts using silhouette scores.
+- Customer profiling: Analyze average spending, purchase frequency, and customer characteristics.
+- Interactive visualizations: Explore customer segments using scatter plots, bar charts, and PCA.
+- Segment naming: Generate descriptive segment labels from customer behavior.
+- Data preprocessing: Handle missing values and standardize numerical features.
+- Customer filtering: Examine individual customer groups.
+- Marketing insights: Suggest possible retention and engagement strategies.
+- CSV export: Download customer assignments and segment summaries.
+- HTML reporting: Generate a shareable segmentation report.
+- Offline analytics: No paid API or cloud account required.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install dependencies:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python -m streamlit run app.py
+
+Step 5: Open http://localhost:8501 in your browser.
+Step 6: Upload your customer CSV/Excel dataset or use the built-in sample dataset.
+Step 7: Choose the clustering features and number of segments, then explore the six dashboard tabs: Overview, RFM Analysis, Clusters & PCA, Profiles, Model Quality, and Export.
